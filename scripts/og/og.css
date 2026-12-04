@@ -1,0 +1,25 @@
+body { background: #fdbe5f !important; }
+.og { width: 1200px; height: 630px; box-sizing: border-box; background: #fdbe5f !important; }
+.og-in { position: relative; width: 100%; height: 100%; overflow: hidden; }
+.og-sky { position: absolute; left: -10px; right: -10px; bottom: -8px; opacity: .95; }
+.og-sky svg { width: 100%; height: auto; display: block; }
+/* the title sits in the centre so a square crop (WhatsApp thumbnails) still reads */
+.og-left { position: absolute; left: 0; right: 0; top: 34px; display: flex; flex-direction: column; align-items: center; z-index: 3; }
+.og-ed { font-family: var(--brand); font-weight: 900; color: #fff; font-size: 40px; letter-spacing: .03em; transform: rotate(-3deg); text-shadow: 3px 3px 0 #d98f2a; line-height: 1; }
+.og-ed span { color: var(--navy); text-shadow: none; margin-left: 10px; }
+.og-word { font-family: var(--brand); font-weight: 900; font-size: 136px; line-height: .95; color: var(--sky); transform: rotate(-2deg); margin: 8px 0 0;
+  -webkit-text-stroke: 5px #141414; paint-order: stroke fill; text-shadow: 6px 6px 0 #fffdf8, 9px 9px 0 #141414; }
+.og-word sup { font-size: 26px; color: #141414; -webkit-text-stroke: 0; text-shadow: none; vertical-align: top; margin-left: 4px; }
+.og-tag { font-family: var(--brand); font-weight: 900; color: var(--navy); font-size: 52px; transform: rotate(-1deg); margin-top: 8px; line-height: 1.05; }
+.og-dar { font-family: var(--brand); font-weight: 900; color: #fff; font-size: 34px; letter-spacing: .12em; text-shadow: 3px 3px 0 #d98f2a; margin-top: 2px; }
+.og-badges { display: flex; gap: 10px; margin-top: 18px; }
+.og-badges span { display: inline-flex; align-items: center; gap: 7px; background: #e07d82; color: #fff; font-weight: 800; font-size: 21px; padding: 7px 15px; border-radius: 999px; border: 3px solid #141414; box-shadow: 3px 3px 0 #141414; }
+.og-deed { position: absolute; left: 4px; top: 178px; transform: rotate(-9deg); filter: drop-shadow(6px 6px 0 rgba(20,20,20,.9)); z-index: 2; }
+.og-right { position: absolute; right: 0; top: 0; width: 300px; height: 630px; z-index: 2; }
+.og-right > div { position: absolute; filter: drop-shadow(6px 6px 0 rgba(20,20,20,.9)); }
+.og-note { right: 6px; top: 150px; transform: rotate(10deg); }
+.og-back { right: 18px; top: 300px; transform: rotate(-7deg); }
+.og-dice { right: 34px; top: 22px; display: flex; gap: 8px; filter: none !important; }
+.og-dice span { display: inline-block; filter: drop-shadow(4px 4px 0 rgba(0,0,0,.35)); }
+.og-tokens { position: absolute; left: 0; right: 0; bottom: 28px; display: flex; gap: 12px; justify-content: center; z-index: 3; }
+.og-tokens .piece { box-shadow: 3px 3px 0 #141414; }

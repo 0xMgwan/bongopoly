@@ -6,7 +6,7 @@
   "cleanUrls": true,
   "rewrites": [
     { "source": "/api/:path*", "destination": "/api" },
-    { "source": "/((?!api/|assets/|manifest\\.webmanifest|.*\\.(?:png|svg|ico|txt|webmanifest)$).*)", "destination": "/index.html" }
+    { "source": "/((?!api/|assets/|manifest\\.webmanifest|.*\\.(?:png|jpg|jpeg|svg|ico|txt|webmanifest)$).*)", "destination": "/index.html" }
   ],
   "functions": { "api/index.ts": { "maxDuration": 15 } }
 }
