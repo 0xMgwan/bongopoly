@@ -471,3 +471,27 @@ p { line-height: 1.5; }
 .turn-clock.low { background: #e5452b; color: #fff; border-color: #141414; animation: clockPulse .8s ease-in-out infinite; }
 @keyframes clockPulse { 50% { transform: scale(1.08); } }
 .setup-go .ap-msg.card { justify-content: center; }
+
+/* install guide */
+.install-card { cursor: pointer; }
+.install-card .ic-icon { width: 40px; height: 40px; border-radius: 10px; border: var(--line); flex: none; }
+.ig { display: flex; flex-direction: column; gap: 12px; }
+.ig-tabs { margin: 2px 0 4px; }
+.ig-step { display: flex; gap: 10px; align-items: flex-start; }
+.ig-n { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: var(--bg); display: grid; place-items: center; font-size: 13px; }
+.ig-txt { font-size: 14px; line-height: 1.5; }
+.ig-btn { display: inline-flex; align-items: center; gap: 4px; padding: 1px 7px; border-radius: 7px; border: var(--line); background: var(--paper); font-weight: 800; font-size: 12.5px; vertical-align: middle; }
+.ig-demo { margin-top: 8px; }
+.ig-bar, .ig-add { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 12px; border: var(--line); background: var(--paper); font-size: 12.5px; }
+.ig-add { justify-content: space-between; }
+.ig-url { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--mute); }
+.ig-or { color: var(--mute); font-size: 11px; }
+.ig-hit { display: inline-grid; place-items: center; padding: 3px 6px; border-radius: 8px; outline: 2.5px solid #e5452b; outline-offset: 1px; color: #1d5fc4; font-weight: 800; }
+.ig-menu { display: flex; flex-direction: column; border-radius: 12px; border: var(--line); background: var(--paper); overflow: hidden; }
+.ig-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; font-size: 13px; border-top: 1px solid rgba(0,0,0,.08); }
+.ig-row:first-child { border-top: 0; }
+.ig-row.on { font-weight: 800; outline: 2.5px solid #e5452b; outline-offset: -3px; border-radius: 10px; }
+.ig-warn { display: flex; gap: 8px; padding: 10px; border-radius: 12px; background: #fff4d6; border: var(--line); font-size: 13px; line-height: 1.45; }
+.ig-warn svg { flex: none; margin-top: 2px; }
+.ig-icon { width: 22px; height: 22px; border-radius: 6px; vertical-align: middle; }
+.ig-go { margin-bottom: 2px; }

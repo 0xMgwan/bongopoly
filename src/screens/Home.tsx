@@ -5,6 +5,7 @@ import { Icon, Piece } from '../components/icons'
 import { TOKENS } from '../game/tokens'
 import { tsh } from '../game/board'
 import { netWorth } from '../game/engine'
+import { InstallCard } from './Install'
 
 export function Home() {
   const s = useGame()
@@ -79,6 +80,8 @@ export function Home() {
             <span className="chip gold">MPYA</span>
           </button>
         </div>
+
+        <InstallCard />
 
         <button className="row-link card" onClick={() => s.go('rules')}>
           <Icon name="book" size={26} fill="#9fd3f2" />

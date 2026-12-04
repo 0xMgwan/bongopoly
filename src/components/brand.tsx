@@ -141,12 +141,12 @@ export function Banknote({ value, width = 220, style }: { value: number; width?:
         <ellipse cx="38" cy="58" rx="22" ry="30" /><ellipse cx="38" cy="58" rx="14" ry="20" />
       </g>
       <g fill="none" stroke={n.edge} strokeWidth="2.2"><polyline points={zig} transform="translate(2 0)" /><polyline points={zig} transform="translate(210 0)" /></g>
-      <g fill={n.edge} opacity=".8">{[0, 1, 2, 3, 4].map(k => <rect key={k} x="182" y={14 + k * 18} width="5" height="10" />)}</g>
+      <g fill={n.edge} opacity=".8">{[0, 1, 2, 3].map(k => <rect key={k} x="182" y={30 + k * 14} width="5" height="8" />)}</g>
       <text x="110" y="20" textAnchor="middle" fontFamily="Londrina Solid, sans-serif" fontWeight="900" fontSize="11" fill={n.ink} letterSpacing=".5">BENKI KUU YA BONGOPOLY</text>
-      <text x="26" y="20" fontFamily="Archivo, sans-serif" fontWeight="900" fontSize="10" fill={n.ink} fillOpacity=".55">{v}</text>
+      <text x="16" y="101" fontFamily="Archivo, sans-serif" fontWeight="900" fontSize="10" fill={n.ink} fillOpacity=".55">{v}</text>
       <text x="105" y="70" textAnchor="middle" fontFamily="Archivo, sans-serif" fontWeight="900" fontStretch="80%" fontSize={value >= 100_000 ? 30 : 34} fill={n.ink}>{v}</text>
       <text x="105" y="86" textAnchor="middle" fontFamily="Patrick Hand, cursive" fontSize="10" fill={n.ink}>{n.words}</text>
-      <text x="196" y="101" textAnchor="end" fontFamily="Archivo, sans-serif" fontWeight="900" fontSize="10" fill={n.ink} fillOpacity=".55">{v}</text>
+      <text x="204" y="101" textAnchor="end" fontFamily="Archivo, sans-serif" fontWeight="900" fontSize="10" fill={n.ink} fillOpacity=".55">{v}</text>
     </svg>
   )
 }
