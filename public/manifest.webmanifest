@@ -1,0 +1,2 @@
+{ "name": "Bongopoly", "short_name": "Bongopoly", "start_url": "/", "display": "standalone", "background_color": "#fdbe5f", "theme_color": "#fdbe5f", "lang": "sw",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }

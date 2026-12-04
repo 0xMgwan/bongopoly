@@ -1,0 +1,37 @@
+{
+  "name": "bongopoly",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite --port 5190",
+    "dev:api": "PORT=8791 tsx watch --env-file-if-exists=.env --env-file-if-exists=.env.local server/local.ts",
+    "build": "tsc --noEmit && tsc --noEmit -p tsconfig.server.json && vite build",
+    "preview": "vite preview --port 5190",
+    "start": "NODE_ENV=production tsx --env-file-if-exists=.env --env-file-if-exists=.env.local server/local.ts",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.server.json",
+    "sim": "tsx scripts/sim.ts"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "framer-motion": "^11.11.17",
+    "immer": "^10.1.1",
+    "postgres": "^3.4.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^4.5.5",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.17",
+    "@electric-sql/pglite-socket": "^0.2.20",
+    "@types/express": "^4.17.25",
+    "@types/node": "^22.20.7",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
